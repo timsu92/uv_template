@@ -20,9 +20,6 @@ Before using this template, you may want to change the project name:
 ...and you may want to change the Python version:
 - [pyproject.toml](./pyproject.toml#L3)
 
-...and you may want to change uv's version:
-- [.github/workflows/python-locks.yml line 14](.github/workflows/python-locks.yml#L14)
-
 ## Usage
 
 ### Using VSCode for development
